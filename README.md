@@ -19,17 +19,24 @@ Final-year Mechatronics Engineering student at Air University, Islamabad (BE Mec
 
 | Project | Description | Technologies |
 | --- | --- | --- |
-| **Digital Twin of a Hexapod (Stewart Platform)** | Final-year project. A six-degree-of-freedom Stewart platform mirrored in Unity, driven by six Actuonix P16-P linear actuators through LAC control boards and an ESP32-S3, with inertial measurement units on the base and the moving platform. Includes inverse-kinematics validation, live telemetry, CSV logging and two-way operation between hardware and twin. | ESP32-S3, Unity, C++, SolidWorks |
-| **Digital Twin of a Spider Robot** | Four-legged walking robot with two servos per leg, modelled in SolidWorks and imported into Unity. The twin is linked to the physical ESP32-S3 robot over Wi-Fi so that simulated and real motion remain synchronised. | ESP32-S3, Unity, SolidWorks |
-| **Digital Twin of a Biped Walking Robot** | Six-servo biped walking robot, migrated from an Arduino Uno to an ESP32 controller and reconstructed in Unity from CAD parts. Current work addresses stable longer strides without inertial feedback. | ESP32, Arduino, Unity |
-| **Multidimensional Digital Twin of a Scissor Lift** | Research project on a multidimensional digital twin of a scissor lift, covering the kinematic model, simulation and validation against the physical mechanism. Manuscript in preparation. | SolidWorks, MATLAB |
-| **Ball Balancing Robot** | Closed-loop balancing platform that holds a ball at a commanded position using position feedback and actuated tilt. | Control systems, embedded firmware |
+| [Digital Twin of a Hexapod](https://github.com/Mueenraza-10/hexapod-digital-twin) | Final-year project. A six-degree-of-freedom Stewart platform mirrored in Unity and synchronised in both directions with ESP32-S3 driven linear actuators, with inverse-kinematics validation, live telemetry and run logging. | ESP32-S3, Unity, C++, SolidWorks |
+| [Digital Twin of a Spider Robot](https://github.com/Mueenraza-10/spider-robot-digital-twin) | Four-legged walking robot with two servos per leg, modelled in SolidWorks, driven in Unity and linked over Wi-Fi to the physical ESP32-S3 robot. | ESP32-S3, Unity, SolidWorks |
+| [Digital Twin of a Biped Walking Robot](https://github.com/Mueenraza-10/biped-robot-digital-twin) | Six-servo biped walking robot, migrated from an Arduino Uno to an ESP32 controller and reconstructed in Unity. | ESP32, Arduino, Unity |
+| [Multidimensional Scissor Lift](https://github.com/Mueenraza-10/multidimensional-scissor-lift) | Scissor lift mechanism with three motions: vertical lift of the top plate, lateral left and right travel, and clockwise and anticlockwise rotation of the base. | SolidWorks, Mechanism design |
+| [Ball Balancing Robot](https://github.com/Mueenraza-10/ball-balancing-robot) | Two-axis balancing platform. A three-leg parallel arrangement, one fixed pivot leg and two actuated legs, tilts the top plate to hold a ball at a set point. | Control systems, Embedded firmware |
 
-Repositories for these projects are being published progressively; links will be added to this table as each repository goes live.
+Source files are being added to these repositories progressively.
 
 ---
 
 ## Research
 
 - Digital twin validation of a cantilever beam - manuscript in preparation
-- Multidimensional digital twin of a scissor lift - manuscript in preparation
+- Multidimensional scissor lift - manuscript in preparation
+
+---
+
+## Contact
+
+- LinkedIn: [muhammad-mueen-u-din](https://www.linkedin.com/in/muhammad-mueen-u-din-3a1511312)
+- Email: razamueen10@gmail.com
